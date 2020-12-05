@@ -19,10 +19,15 @@ const laravelUikit = new LaravelUikit()
 In your `app.scss` (create the file if it doesn't exists), paste the following:
 
 ```scss
+// UIKit stylesheets
 @import "~uikit/src/scss/variables-theme.scss";
 @import "~uikit/src/scss/mixins-theme.scss";
 @import "~uikit/src/scss/uikit-theme.scss";
+
+// Simplebar stylesheet
 @import '~simplebar/dist/simplebar.min.css';
+
+// Package stylesheet
 @import "../../vendor/sowrensen/laravel-uikit/resources/sass/laravel-uikit";
 ```
 
