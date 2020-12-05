@@ -1,3 +1,3 @@
-[Home](https://github.com/sowrensen/laravel-uikit/wiki)
-[Requirements](https://github.com/sowrensen/laravel-uikit/wiki/Requirements)
-[Installation](https://github.com/sowrensen/laravel-uikit/wiki/Installation)
+* [Home](https://github.com/sowrensen/laravel-uikit/wiki)
+* [Requirements](https://github.com/sowrensen/laravel-uikit/wiki/Requirements)
+* [Installation](https://github.com/sowrensen/laravel-uikit/wiki/Installation)
