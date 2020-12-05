@@ -2,3 +2,4 @@
 * [Requirements](https://github.com/sowrensen/laravel-uikit/wiki/Requirements)
 * [Installation](https://github.com/sowrensen/laravel-uikit/wiki/Installation)
 * [Integration](https://github.com/sowrensen/laravel-uikit/wiki/Integration)
+* [Resources &amp; Publishing](https://github.com/sowrensen/laravel-uikit/wiki/Resources-and-Publishing)
