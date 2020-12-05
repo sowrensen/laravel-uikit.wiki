@@ -37,3 +37,5 @@ In your `app.scss` (create the file if it doesn't exists), paste the following:
 @import '~simplebar/dist/simplebar.min.css';
 @import "../../vendor/sowrensen/laravel-uikit/resources/sass/laravel-uikit";
 ```
+
+After that run `npm run dev` and you are good to go.
