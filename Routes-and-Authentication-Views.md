@@ -15,6 +15,8 @@ In this section you can specify the authentication route names. By default, the 
 
 > Note: Only route names are allowed here, not URLs.
 
+<hr>
+
 ### Authentication View
 
 In this subgroup, you can customize the look of default authentication views. Note that, for simplicity only **login**, **register**, and **forgot password** views are provided. You can follow the structure of these pages to create other authentication views like **email confirmation** and **password reset**. There are three keys to customize the base layout:
