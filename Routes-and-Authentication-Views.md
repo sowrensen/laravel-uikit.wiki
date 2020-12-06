@@ -1,0 +1,26 @@
+### Routes
+
+In this section you can specify the authentication route names. By default, the route names of Laravel 8 are provided. If you are using custom routes or earlier versions, configure them accordingly. These route names will be used in the authentication pages.
+
+```php
+'routes' => [
+        'login_route' => 'login',
+        'logout_route' => 'logout',
+        'profile_route' => 'profile',
+        'register_route' => 'register',
+        'password_reset' => 'password.request',
+        'password_email' => 'password.email'
+    ],
+```
+
+> Note: Only route names are allowed here, not URLs.
+
+### Authentication View
+
+In this subgroup, you can customize the look of default authentication views. Note that, for simplicity only **login**, **register**, and **forgot password** views are provided. You can follow the structure of these pages to create other authentication views like **email confirmation** and **password reset**. There are three keys to customize the base layout:
+
+1. `heading_classes`: Heading is the section where your brand name and logo will be displayed.
+2. `heading_image_classes`: Classes to apply on the brand logo in heading section.
+3. `card_classes`: Classes to apply on the base card component.
+
+The classes applied by default are generic UIKit classes.
