@@ -4,7 +4,7 @@ The package comes with a config file and some basic Laravel Blade views. While y
 php artisan vendor:publish --tag=uikit-config
 ```
 
-A PHP file named `uikit.php` will be copied to the **config** directory of your application. You will find description of each config key in [Configuration](https://github.com/sowrensen/laravel-uikit/wiki/Configuration) section.
+A PHP file named `uikit.php` will be copied to the **config** directory of your application. You will find description of each config key in **Configuration** section.
 
 If you do want to customize the built-in views, just publish them by running:
 
