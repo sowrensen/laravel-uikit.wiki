@@ -1,6 +1,6 @@
 The `sidebar` group is for customizing the sidebar and defining the sidebar menus.
 
-#### Theme
+### Theme
 
 Here you can set the theme of your sidebar.
 
@@ -17,11 +17,11 @@ $offcanvas-bar-background: #F7F7F7;
 $offcanvas-bar-color-mode: dark;
 ```
 
-#### Menu
+### Menu
 
 This is the section where you would define the sidebar navigation links. An item can be one of these three: i) **header**, ii) **divider**, or iii) **link**. A link can have a submenu, where a submenu may consists of these three subsequently.
 
-##### Header
+#### Header
 
 A header element should be defined with the array key `header` and the value represents the header text.
 
@@ -29,7 +29,7 @@ A header element should be defined with the array key `header` and the value rep
 ['header' => 'General']
 ```
 
-##### Divider
+#### Divider
 
 Like header, a divider can be defined with the key `divider`. The value of this key can be set to `true` or `false` in order to toggle the divider visibility.
 
@@ -37,4 +37,4 @@ Like header, a divider can be defined with the key `divider`. The value of this 
 ['divider' => true]
 ```
 
-##### Link
+#### Link
