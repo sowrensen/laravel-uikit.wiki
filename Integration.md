@@ -1,4 +1,4 @@
-### JavaScript
+## JavaScript
 
 In your `bootstrap.js` file, paste the following block of code:
 
@@ -20,7 +20,7 @@ const laravelUikit = new LaravelUikit()
 
 <hr>
 
-### Stylesheets
+## Stylesheets
 
 In your `app.scss` (create the file if it doesn't exists), paste the following:
 

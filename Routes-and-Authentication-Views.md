@@ -1,4 +1,4 @@
-### Routes
+## Routes
 
 In this section you can specify the authentication route names. By default, the route names of Laravel 8 are provided. If you are using custom routes or earlier versions, configure them accordingly. These route names will be used in the authentication pages.
 
@@ -17,7 +17,7 @@ In this section you can specify the authentication route names. By default, the 
 
 <hr>
 
-### Authentication View
+## Authentication View
 
 In this group, you can customize the look of default authentication views. Note that, for simplicity, only **login**, **register**, and **forgot password** views are provided. You can follow the structure of these pages to create other authentication views like **email confirmation** and **password reset**. There are three keys to customize the base layout:
 

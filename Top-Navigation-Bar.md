@@ -3,7 +3,7 @@ The `navbar` group lets you customize the top navigation bar. With first two key
 1. `background`: The background color of the top navigation bar. This key accepts CSS properties e.g., linear-gradient. (required)
 2. `extra_classes`: When you change the background class, you may have to change the forecolor for better contrast. With this key, you can set extra classes needed for that purpose. (optional)
 
-### Logo Subgroup
+## Logo Subgroup
 
 This subgroup configures the section where brand name and logo is displayed on the left side of the navigation bar. There are four keys:
 
@@ -12,7 +12,7 @@ This subgroup configures the section where brand name and logo is displayed on t
 3. `classes`: UIKit classes applied on the whole section. (required)
 4. `image_classes`: Classes applied on the logo image only. (required)
 
-### User Section Subgroup
+## User Section Subgroup
 
 For an authenticated user, on the rightmost side of the navigation bar a user section will be displayed. The keys are:
 
@@ -21,5 +21,3 @@ For an authenticated user, on the rightmost side of the navigation bar a user se
 3. `image_classes`: While hovering on the icon, a dropdown will be displayed with the user name, avatar, and link to profile and logout. Specify classes that should be applied on the user avatar. (optional)
 
 [[assets/user-section.png|alt=User Section]]
-
-

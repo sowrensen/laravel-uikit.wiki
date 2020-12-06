@@ -1,4 +1,4 @@
-### Application Title
+## Application Title
 
 The first section of the config file is about the application title. There are three keys:
 
@@ -10,7 +10,7 @@ The first section of the config file is about the application title. There are t
 
 <hr>
 
-### Brand Name and Logo
+## Brand Name and Logo
 
 In this section, you can set the brand name and logo for your application. These which will be shown on auth pages and in the top navigation bar. There are three keys:
 
@@ -20,7 +20,7 @@ In this section, you can set the brand name and logo for your application. These
 
 <hr>
 
-### Application Favicon
+## Application Favicon
 
 In this section, you can enable/disable the favicon of your app.
 

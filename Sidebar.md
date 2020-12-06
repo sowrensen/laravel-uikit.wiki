@@ -46,20 +46,143 @@ Links are the actual navigation items in sidebar. You can combine generic items 
 **The attributes at a glance**
 
 <table>
-<tr>
-<td>text</td>
-<td>icon</td>
-</tr>
+    <tr>
+        <td>text</td>
+        <td>route</td>
+        <td>url</td>
+        <td>icon</td>
+        <td>attributes</td>
+    </tr>
+    <tr>
+        <td>id</td>
+        <td>submenu</td>
+        <td>label</td>
+        <td>label_type</td>
+        <td>active</td>
 </table>
-
 
 #### text
 
-Text is what will be shown between the `<a>` and the `</a>` tag, i.e., the name of the link.
+Text is what will be shown between the `<a>` and the `</a>` tag, i.e., the name of the link. (required)
 
 ```php
 'text' => 'Profile'
 ```
 
-* `route`: The standard Laravel route name. Note that any non-existing route will throw an error.
-* `url`: Instead of route name, you can specify the plain URL for a link.
+#### route
+
+The standard Laravel route name. Note that any non-existing route will throw an error. (required unless `url` is defined)
+
+```php
+'route' => 'profile'
+```
+
+#### url
+
+Instead of route name, you can specify the plain URL for a link. (required unless `route` is defined)
+
+```php
+'url' => '/profile'
+```
+
+> Note: Avoid using `route` and `url` together.
+
+#### icon
+
+UIKit icon name to show beside the text. (optional)
+
+```php
+'icon' => 'user'
+```
+
+#### attributes
+
+If you want to specify any UIKit attribute, you can define here. For example if any of your link should be treated as `uk-toggle`, you can specify the attribute here. Using this key, you can trigger a modal. (optional)
+
+```php
+'attributes' => 'uk-toggle'
+```
+
+#### id
+
+Set an ID to a link. (optional)
+
+```php
+'id' => 'switch'
+```
+
+#### submenu
+
+Here you can define multilevel menu and group generic links together. It takes an array of items, which can be a header, a divider, or a link. (optional)
+
+```php
+[
+    'text' => 'Accounts',
+    'icon' => 'gitter',
+    'submenu' => [
+        [
+            'text' => 'Profile',
+            'submenu' => [
+                [...],
+                [...]
+            ]
+        ],
+        [
+            'text' => 'Change avatar',
+            'url' => '/avatar/change'
+        ]
+    ]
+]
+```
+
+> Note: Usually the parent item should not have the route or url key defined. Even if they have, it will not work.
+
+
+#### label
+
+If you want to show a `uk-label` beside a link, you can specify the text of the label here. (optional)
+
+```php
+[
+    'text' => 'Messages',
+    'url' => '/messages',
+    'icon' => 'mail',
+    'label' => '15'
+]
+```
+
+#### label_type
+
+Set the color of the label. Specify any standard UIKit label class.
+
+```php
+[
+    'text' => 'Messages',
+    'url' => '/messages',
+    'icon' => 'mail',
+    'label' => '15',
+    'label_type' => 'success'
+]
+```
+
+#### active
+
+Laravel-UIKit package can detect the current active link and set necessary classes automatically to the corresponding item and the parent item (in case of nested items). But you can specify a custom pattern to follow or can explicitly mark a link as active. (optional)
+
+The `active` key may accept three type of value, boolean (true or false), string (regex pattern or string pattern), or an array (set of regex pattern or string pattern).
+
+```php
+'active' => true
+```
+
+or,
+
+```php
+'active' => 'users/*/profile' // maches any users/{user}/profile url
+```
+
+or,
+
+```php
+'active' => ['users/*/profile', 'regex:/users\/\d+\/profile/']
+```
