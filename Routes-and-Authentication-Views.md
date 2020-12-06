@@ -19,10 +19,10 @@ In this section you can specify the authentication route names. By default, the 
 
 ### Authentication View
 
-In this subgroup, you can customize the look of default authentication views. Note that, for simplicity, only **login**, **register**, and **forgot password** views are provided. You can follow the structure of these pages to create other authentication views like **email confirmation** and **password reset**. There are three keys to customize the base layout:
+In this group, you can customize the look of default authentication views. Note that, for simplicity, only **login**, **register**, and **forgot password** views are provided. You can follow the structure of these pages to create other authentication views like **email confirmation** and **password reset**. There are three keys to customize the base layout:
 
-1. `heading_classes`: Heading is the section where your brand name and logo will be displayed.
-2. `heading_image_classes`: Classes to apply on the brand logo in heading section.
-3. `card_classes`: Classes to apply on the base card component.
+1. `heading_classes`: Heading is the section where your brand name and logo will be displayed. (optional)
+2. `heading_image_classes`: Classes to apply on the brand logo in heading section. (optional)
+3. `card_classes`: Classes to apply on the base card component. (optional)
 
 The classes applied by default are generic UIKit classes.
