@@ -59,6 +59,14 @@ Links are the actual navigation items in sidebar. You can combine generic items 
         <td>label</td>
         <td>label_type</td>
         <td>active</td>
+    </tr>
+    <tr>
+        <td>restricted</td>
+        <td></td>
+        <td></td>
+        <td></td>
+        <td></td>
+    <tr>
 </table>
 
 #### text
@@ -135,7 +143,7 @@ Here you can define multilevel menu and group generic links together. It takes a
 ]
 ```
 
-> Note: Usually the parent item should not have the route or url key defined. Even if they have, it will not work.
+> Note: Usually the parent item should not have a route, a url, or an attributes key defined. Even if they are, they will not render.
 
 
 #### label
@@ -186,3 +194,14 @@ or,
 ```php
 'active' => ['users/*/profile', 'regex:/users\/\d+\/profile/'] // maches any users/{user}/profile url
 ```
+
+
+#### restricted
+
+This is a boolean key, by setting `true` or `false`, you can control visibility of an item.
+
+```php
+'restricted' => true
+```
+
+However it is pretty lame to hard-code the visibility. To determine the visibility dynamically you can define your own filter. You will see how to define custom filters in the next section.

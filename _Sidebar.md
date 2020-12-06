@@ -8,3 +8,5 @@
   * [Routes &amp; Authentication](https://github.com/sowrensen/laravel-uikit/wiki/Routes-and-Authentication-Views)
   * [Top Navigation Bar](https://github.com/sowrensen/laravel-uikit/wiki/Top-Navigation-Bar)
   * [Sidebar](https://github.com/sowrensen/laravel-uikit/wiki/Sidebar)
+  * [Filters](https://github.com/sowrensen/laravel-uikit/wiki/Filters)
+  * [Footer](https://github.com/sowrensen/laravel-uikit/wiki/Footer)
