@@ -8,6 +8,8 @@ The first section of the config file is about the application title. There are t
 
 > Note: The `title_prefix` and `title_suffix` keys accept html tags and entities.
 
+<hr>
+
 ### Brand Name and Logo
 
 In this section, you can set the brand name and logo for your application. These which will be shown on auth pages and in the top navigation bar. There are three keys:
@@ -15,6 +17,8 @@ In this section, you can set the brand name and logo for your application. These
 1. `brand_name`: Name of your application. (required)
 2. `brand_logo`: Logo for your application. Specify the path, e.g., `/images/logo.svg`. (optional)
 3. `brand_logo_alt_text`: The alternate text for brand logo. (optional)
+
+<hr>
 
 ### Application Favicon
 
