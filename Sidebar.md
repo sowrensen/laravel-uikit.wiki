@@ -47,7 +47,7 @@ Links are the actual navigation items in sidebar. You can combine generic items 
 
 <table>
     <tr>
-        <td>text</td>
+        <td>[text](#text)</td>
         <td>route</td>
         <td>url</td>
         <td>icon</td>
