@@ -5,4 +5,4 @@
 * [Resources &amp; Publishing](https://github.com/sowrensen/laravel-uikit/wiki/Resources-and-Publishing)
 * [Configuration](#)
   * [Title, Brand Name &amp; Logo](https://github.com/sowrensen/laravel-uikit/wiki/Title,-Brand-Name,-and-Logo)
-  * [Routes &amp; Authentication](https://github.com/sowrensen/laravel-uikit/wiki/Routes-and-Authentication)
+  * [Routes &amp; Authentication](https://github.com/sowrensen/laravel-uikit/wiki/Routes-and-Authentication-Views)
