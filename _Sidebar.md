@@ -7,3 +7,4 @@
   * [Title, Brand Name &amp; Logo](https://github.com/sowrensen/laravel-uikit/wiki/Title,-Brand-Name,-and-Logo)
   * [Routes &amp; Authentication](https://github.com/sowrensen/laravel-uikit/wiki/Routes-and-Authentication-Views)
   * [Top Navigation Bar](https://github.com/sowrensen/laravel-uikit/wiki/Top-Navigation-Bar)
+  * [Sidebar](https://github.com/sowrensen/laravel-uikit/wiki/Sidebar)
