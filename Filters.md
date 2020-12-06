@@ -31,4 +31,4 @@ class CustomFilter implements FilterInterface
 }
 ```
 
-Here you can determine the visibility of an item for a particular role of user by manipulating the [`restricted`](#) attribute of sidebar link.
+Here you can determine the visibility of an item for a particular role of user by manipulating the [`restricted`](https://github.com/sowrensen/laravel-uikit/wiki/Sidebar#restricted) attribute of sidebar link.
