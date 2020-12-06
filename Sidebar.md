@@ -66,7 +66,7 @@ Links are the actual navigation items in sidebar. You can combine generic items 
         <td></td>
         <td></td>
         <td></td>
-    <tr>
+    </tr>
 </table>
 
 #### text
