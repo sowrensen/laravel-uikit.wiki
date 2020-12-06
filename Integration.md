@@ -1,3 +1,5 @@
+### JavaScript
+
 In your `bootstrap.js` file, paste the following block of code:
 
 ```js
@@ -15,6 +17,10 @@ window.UIKit = UIkit
 import LaravelUikit from '../../vendor/sowrensen/laravel-uikit/resources/js/laravel-uikit'
 const laravelUikit = new LaravelUikit()
 ```
+
+<hr>
+
+### Stylesheets
 
 In your `app.scss` (create the file if it doesn't exists), paste the following:
 
