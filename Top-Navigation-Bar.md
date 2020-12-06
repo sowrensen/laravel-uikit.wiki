@@ -20,5 +20,6 @@ For an authenticated user, on the rightmost side of the navigation bar a user se
 2. `icon`: Define which UIKit icon should be placed for the menu. (required)
 3. `image_classes`: While hovering on the icon, a dropdown will be displayed with the user name, avatar, and link to profile and logout. Specify classes that should be applied on the user avatar. (optional)
 
-<img src="https://github.com/sowrensen/laravel-uikit/blob/master/assets/user-section.png"
-     alt="User Section" width="300"/>
+[[assets/user-section.png|alt=User Section]]
+
+
