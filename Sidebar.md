@@ -184,5 +184,5 @@ or,
 or,
 
 ```php
-'active' => ['users/*/profile', 'regex:/users\/\d+\/profile/']
+'active' => ['users/*/profile', 'regex:/users\/\d+\/profile/'] // maches any users/{user}/profile url
 ```
