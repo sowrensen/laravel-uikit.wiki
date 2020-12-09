@@ -31,7 +31,7 @@ In your `app.scss` (create the file if it doesn't exists), paste the following:
 @import "~uikit/src/scss/uikit-theme.scss";
 
 // Simplebar stylesheet
-@import '~simplebar/dist/simplebar.min.css';
+@import "~simplebar/dist/simplebar.min.css";
 
 // Package stylesheet
 @import "../../vendor/sowrensen/laravel-uikit/resources/sass/laravel-uikit";
