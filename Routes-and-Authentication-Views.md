@@ -15,6 +15,8 @@ In this section you can specify the authentication route names. By default, the 
 
 > Note: Only route names are allowed here, not URLs.
 
+> Note: Routes are being checked using `\Route::has()` method, hence in case of an invalid route name, '#' will be set as action. If your defined routes are not working, this might be the case.
+
 <hr>
 
 ## Authentication View
