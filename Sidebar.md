@@ -173,6 +173,8 @@ Set the color of the label. Specify any standard UIKit label class.
 ]
 ```
 
+> Note: Doesn't work when `uk-light` class is set to the parent element.
+
 #### active
 
 Laravel-UIKit package can detect the current active link and set necessary classes automatically to the corresponding item and the parent item (in case of nested items). But you can specify a custom pattern to follow or can explicitly mark a link as active. (optional)
