@@ -7,10 +7,12 @@ The `navbar` group lets you customize the top navigation bar. With first two key
 
 This subgroup configures the section where brand name and logo is displayed on the left side of the navigation bar. There are four keys:
 
-1. `enabled`: Enables or disables the logo. If disabled only brand name will be visible. (required)
-2. `link`: The **href** of this section. (required)
-3. `classes`: UIKit classes applied on the whole section. (required)
+1. `link`: The **href** of this section. (required)
+2. `classes`: UIKit classes applied on the whole section. (required)
+3. `display_image`: If set to `false`, only brand name will be displayed in this section. Also, before enabling this, don't forget to set a `brand_logo`. See [how to set a brand logo in this section](https://github.com/sowrensen/laravel-uikit/wiki/Title,-Brand-Name,-and-Logo).
 4. `image_classes`: Classes applied on the logo image only. (required)
+
+> Note: To display
 
 ## User Section Subgroup
 
@@ -19,5 +21,7 @@ For an authenticated user, on the rightmost side of the navigation bar a user se
 1. `enabled`: Pretty self explanatory. You can entirely disable this user section if you want. (required)
 2. `icon`: Define which UIKit icon should be placed for the menu. (required)
 3. `image_classes`: While hovering on the icon, a dropdown will be displayed with the user name, avatar, and link to profile and logout. Specify classes that should be applied on the user avatar. (optional)
+
+> Note: To display the user avatar you should define a `getAvatar()` method in the User class. The method should return the path of the image or a placeholder.
 
 [[assets/user-section.png|alt=User Section]]
