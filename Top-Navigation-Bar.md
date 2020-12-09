@@ -12,8 +12,6 @@ This subgroup configures the section where brand name and logo is displayed on t
 3. `display_image`: If set to `false`, only brand name will be displayed in this section. Also, before enabling this, don't forget to set a `brand_logo`. See [how to set a brand logo in this section](https://github.com/sowrensen/laravel-uikit/wiki/Title,-Brand-Name,-and-Logo).
 4. `image_classes`: Classes applied on the logo image only. (required)
 
-> Note: To display
-
 ## User Section Subgroup
 
 For an authenticated user, on the rightmost side of the navigation bar a user section will be displayed. The keys are:
