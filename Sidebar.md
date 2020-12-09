@@ -51,20 +51,17 @@ Links are the actual navigation items in sidebar. You can combine generic items 
         <td>route</td>
         <td>url</td>
         <td>icon</td>
-        <td>attributes</td>
     </tr>
     <tr>
+        <td>attributes</td>
         <td>id</td>
         <td>submenu</td>
         <td>label</td>
-        <td>label_type</td>
-        <td>active</td>
     </tr>
     <tr>
+        <td>label_type</td>
+        <td>active</td>
         <td>restricted</td>
-        <td></td>
-        <td></td>
-        <td></td>
         <td></td>
     </tr>
 </table>
