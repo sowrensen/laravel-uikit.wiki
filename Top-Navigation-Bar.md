@@ -9,7 +9,7 @@ This subgroup configures the section where brand name and logo is displayed on t
 
 1. `link`: The **href** of this section. (required)
 2. `classes`: UIKit classes applied on the whole section. (required)
-3. `display_image`: If set to `false`, only brand name will be displayed in this section. Also, before enabling this, don't forget to set a `brand_logo`. See [how to set a brand logo in this section](https://github.com/sowrensen/laravel-uikit/wiki/Title,-Brand-Name,-and-Logo).
+3. `display_image`: If set to `false`, only brand name will be displayed in this section. Also, before enabling this, don't forget to set a `brand_logo`. See [how to set a brand logo in this section](https://github.com/sowrensen/laravel-uikit/wiki/Title,-Brand-Name,-and-Logo#brand-name-and-logo).
 4. `image_classes`: Classes applied on the logo image only. (required)
 
 ## User Section Subgroup
