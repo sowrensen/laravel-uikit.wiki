@@ -10,3 +10,4 @@
   * [Filters](https://github.com/sowrensen/laravel-uikit/wiki/Filters)
   * [Footer](https://github.com/sowrensen/laravel-uikit/wiki/Footer)
 * [Usage](https://github.com/sowrensen/laravel-uikit/wiki/Usage)
+* [Extras](https://github.com/sowrensen/laravel-uikit/wiki/Extras)
