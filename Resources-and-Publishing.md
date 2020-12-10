@@ -1,6 +1,6 @@
 ## Config file
 
-The package comes with a config file and some basic Laravel Blade views. While you can use the built-in layout without any modification, you have to publish the config file in order to configure your application related settings and the sidebar menus. To do so run:
+The package comes with a config file and some basic Laravel Blade views. While you can use the built-in layout without any modification, you have to publish the config file in order to configure your application related settings and the sidebar menus. To do so, run:
 
 ```shell
 php artisan vendor:publish --tag=uikit-config
