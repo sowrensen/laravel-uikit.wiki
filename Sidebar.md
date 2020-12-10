@@ -102,7 +102,7 @@ UIKit icon name to show beside the text. (optional)
 
 #### attributes
 
-If you want to specify any UIKit attribute, you can define here. For example if any of your link should be treated as `uk-toggle`, you can specify the attribute here. Using this key, you can trigger a modal. (optional)
+If you want to specify any UIKit attribute, you can define here. Suppose you want to trigger a modal from a sidebar item.You should set this key to `uk-toggle` and the `url` key should point to the ID of the modal. (optional)
 
 ```php
 'attributes' => 'uk-toggle'
