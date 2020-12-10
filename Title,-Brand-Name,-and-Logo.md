@@ -12,7 +12,7 @@ The first section of the config file is about the application title. There are t
 
 ## Brand Name and Logo
 
-In this section, you can set the brand name and logo for your application. These which will be shown on auth pages and in the top navigation bar. There are three keys:
+In this section, you can set the brand name and logo for your application. These will be shown on auth pages and in the top navigation bar. There are three keys:
 
 1. `brand_name`: Name of your application. (required)
 2. `brand_logo`: Logo for your application. Specify the path, e.g., `/images/logo.svg`. (optional)
