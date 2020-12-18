@@ -242,7 +242,7 @@ namespace App\Listeners;
 
 use Sowren\LaravelUikit\Events\MenuCompiling;
 
-class AddMenuItems
+class RegisterAdditionalMenu
 {
     /**
      * Handle the event.
