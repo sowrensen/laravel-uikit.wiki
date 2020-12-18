@@ -62,7 +62,7 @@ Links are the actual navigation items in sidebar. You can combine generic items 
         <td>label_type</td>
         <td>active</td>
         <td>restricted</td>
-        <td></td>
+        <td>bookmark</td>
     </tr>
 </table>
 
@@ -204,3 +204,22 @@ This is a boolean key, by setting `true` or `false`, you can control visibility 
 ```
 
 However it is pretty lame to hard-code the visibility. To determine the visibility dynamically you can define your own filter. You will see how to define custom filters in the next section.
+
+#### bookmark
+
+Bookmark is a special attribute meant for identifying a particular menu item. This will be useful in cases like dynamically adding menu items during runtime. The procedure to add menu in runtime will be discussed below.
+
+```php
+'bookmark' => 'my-special-key'
+```
+
+> Note: The key should be unique for each item. Redundant key may results into unwanted behavior.
+
+<hr>
+
+## Adding menu items during runtime
+
+It is possible to add menu items dynamically during runtime in the end, beginning, or after/before a particular menu or submenu. There are three methods which will be useful for this purpose:
+
+1. add(...$items)
+
