@@ -8,7 +8,9 @@ Here you can set the theme of your sidebar.
 theme => "dark" // or, "light"
 ```
 
-However, **this only works for desktop view**. To change the theme in mobile view, which is by default dark, you have to **customize UIKit variables**. Set these following variables in `_variables.scss`  and import it to your main scss file.
+However, **this only works for desktop view**. To change the theme in mobile view, which is by default dark, you have
+to **customize UIKit variables**. Set these following variables in `_variables.scss`  and import it to your main scss
+file.
 
 ```scss
 // _variables.scss
@@ -19,7 +21,9 @@ $offcanvas-bar-color-mode: dark;
 
 ## Menu
 
-This is the section where you would define the sidebar navigation links. An item can be one of these three: i) **header**, ii) **divider**, or iii) **link**. A link can have a submenu, where a submenu may consists of these three subsequently.
+This is the section where you would define the sidebar navigation links. An item can be one of these three: i) **
+header**, ii) **divider**, or iii) **link**. A link can have a submenu, where a submenu may consists of these three
+subsequently.
 
 ### Header
 
@@ -31,7 +35,8 @@ A header element should be defined with the array key `header` and the value rep
 
 ### Divider
 
-Like header, a divider can be defined with the key `divider`. The value of this key can be set to `true` or `false` in order to toggle the divider visibility.
+Like header, a divider can be defined with the key `divider`. The value of this key can be set to `true` or `false` in
+order to toggle the divider visibility.
 
 ```php
 ['divider' => true]
@@ -39,7 +44,8 @@ Like header, a divider can be defined with the key `divider`. The value of this 
 
 ### Link
 
-Links are the actual navigation items in sidebar. You can combine generic items by grouping them in submenu under a menu. However, the attributes are same both for the menu and the submenus.
+Links are the actual navigation items in sidebar. You can combine generic items by grouping them in submenu under a
+menu. However, the attributes are same both for the menu and the submenus.
 
 > Note: To be able to qualify as a link, an item must have to have a `text`, and a `route` or a `url` attribute.
 
@@ -76,7 +82,8 @@ Text is what will be shown between the `<a>` and the `</a>` tag, i.e., the name 
 
 #### route
 
-The standard Laravel route name. Note that any non-existing route will throw an error. (required unless `url` is defined)
+The standard Laravel route name. Note that any non-existing route will throw an error. (required unless `url` is
+defined)
 
 ```php
 'route' => 'profile'
@@ -102,7 +109,8 @@ UIKit icon name to show beside the text. (optional)
 
 #### attributes
 
-If you want to specify any UIKit attribute, you can define here. Suppose you want to trigger a modal from a sidebar item.You should set this key to `uk-toggle` and the `url` key should point to the ID of the modal. (optional)
+If you want to specify any UIKit attribute, you can define here. Suppose you want to trigger a modal from a sidebar
+item.You should set this key to `uk-toggle` and the `url` key should point to the ID of the modal. (optional)
 
 ```php
 'attributes' => 'uk-toggle'
@@ -118,7 +126,8 @@ Set an ID to a link. (optional)
 
 #### submenu
 
-Here you can define multilevel menu and group generic links together. It takes an array of items, which can be a header, a divider, or a link. (optional)
+Here you can define multilevel menu and group generic links together. It takes an array of items, which can be a header,
+a divider, or a link. (optional)
 
 ```php
 [
@@ -141,7 +150,6 @@ Here you can define multilevel menu and group generic links together. It takes a
 ```
 
 > Note: Usually the parent item should not have a route, a url, or an attributes key defined. Even if they are, they will not render.
-
 
 #### label
 
@@ -174,9 +182,12 @@ Set the color of the label. Specify any standard UIKit label class.
 
 #### active
 
-Laravel-UIKit package can detect the current active link and set necessary classes automatically to the corresponding item and the parent item (in case of nested items). But you can specify a custom pattern to follow or can explicitly mark a link as active. (optional)
+Laravel-UIKit package can detect the current active link and set necessary classes automatically to the corresponding
+item and the parent item (in case of nested items). But you can specify a custom pattern to follow or can explicitly
+mark a link as active. (optional)
 
-The `active` key may accept three type of value, boolean (true or false), string (regex pattern or string pattern), or an array (set of regex pattern or string pattern).
+The `active` key may accept three type of value, boolean (true or false), string (regex pattern or string pattern), or
+an array (set of regex pattern or string pattern).
 
 ```php
 'active' => true
@@ -194,7 +205,6 @@ or,
 'active' => ['users/*/profile', 'regex:/users\/\d+\/profile/'] // maches any users/{user}/profile url
 ```
 
-
 #### restricted
 
 This is a boolean key, by setting `true` or `false`, you can control visibility of an item.
@@ -203,11 +213,14 @@ This is a boolean key, by setting `true` or `false`, you can control visibility 
 'restricted' => true
 ```
 
-However it is pretty lame to hard-code the visibility. To determine the visibility dynamically you can define your own filter. You will see how to define custom filters in the next section.
+However it is pretty lame to hard-code the visibility. To determine the visibility dynamically you can define your own
+filter. You will see how to define custom filters in the next section.
 
 #### bookmark
 
-Bookmark is a special attribute meant for identifying a particular menu item. This will be useful in cases like dynamically adding menu items during runtime. The procedure to add menu in runtime will be discussed below.
+Bookmark is a special attribute meant for identifying a particular menu item. This will be useful in cases like
+dynamically adding menu items during runtime. You can insert additional menu items before, after, or inside of an
+existing item using this identification key. The procedure to add menu in runtime will be discussed below.
 
 ```php
 'bookmark' => 'my-special-key'
@@ -219,7 +232,56 @@ Bookmark is a special attribute meant for identifying a particular menu item. Th
 
 ## Adding menu items during runtime
 
-It is possible to add menu items dynamically during runtime in the end, beginning, or after/before a particular menu or submenu. There are three methods which will be useful for this purpose:
+It is possible to add menu items dynamically during runtime in the end, beginning, or after/before a particular menu or
+submenu. Create a new listener class for the `MenuCompiling` event like following:
 
-1. add(...$items)
+```php
+<?php
 
+namespace App\Listeners;
+
+use Sowren\LaravelUikit\Events\MenuCompiling;
+
+class AddMenuItems
+{
+    /**
+     * Handle the event.
+     *
+     * @param  MenuCompiling  $event
+     * @return void
+     * @throws \Sowren\LaravelUikit\Exceptions\BookmarkIsNotFound
+     */
+    public function handle(MenuCompiling $event)
+    {
+        // At the end of the default menus
+        $event->compiler->add(['text' => 'New Item 1', 'url' => '#'], ['text' => 'New Item 2', 'url' => '#']);
+        
+        // or, before a particular item
+        $event->compiler->addBefore('my-special-key', ['text' => 'New Item', 'url' => '#']);
+        
+        // or, after a particular item
+        $event->compiler->addAfter('my-special-key', ['text' => 'New Item', 'url' => '#']);
+        
+        // or, inside a particular item
+        $event->compiler->addInside('my-special-key', ['text' => 'New Item', 'url' => '#']);
+    }
+}
+```
+
+However, without creating a class, you can do this to the `boot()` method of your `AppServiceProvider` class also, though it is a "standard operating procedure" to define a separate class.
+
+```php
+// app/Providers/AppServiceProvider.php
+
+use Sowren\LaravelUikit\Events\MenuCompiling;
+...
+
+public function boot()
+{
+    Event::listen(MenuCompiling::class, function (MenuCompiling $event) {
+        $event->compiler->add(['header' => 'Custom']);
+    });
+}
+```
+
+> Note: If you notice items appearing at wrong place, you might want to check your `bookmark` keys. It might be possible that there are some redundancies.
