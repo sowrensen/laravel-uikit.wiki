@@ -273,6 +273,7 @@ However, without creating a class, you can do this to the `boot()` method of you
 ```php
 // app/Providers/AppServiceProvider.php
 
+use Illuminate\Support\Facades\Event;
 use Sowren\LaravelUikit\Events\MenuCompiling;
 ...
 
