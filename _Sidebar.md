@@ -17,6 +17,6 @@
     * [Adding menu items during runtime](https://github.com/sowrensen/laravel-uikit/wiki/Sidebar#adding-menu-items-during-runtime)
   * [Filters](https://github.com/sowrensen/laravel-uikit/wiki/Filters)
   * [Footer](https://github.com/sowrensen/laravel-uikit/wiki/Footer)
-  * [Pagination Align](https://github.com/sowrensen/laravel-uikit/wiki/pagination-align)
+  * [Pagination](https://github.com/sowrensen/laravel-uikit/wiki/pagination)
 * [Usage](https://github.com/sowrensen/laravel-uikit/wiki/Usage)
 * [Extras](https://github.com/sowrensen/laravel-uikit/wiki/Extras)
