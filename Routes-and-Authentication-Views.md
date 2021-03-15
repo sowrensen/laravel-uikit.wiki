@@ -9,11 +9,14 @@ In this section you can specify the authentication route names. By default, the 
         'profile_route' => 'profile',
         'register_route' => 'register',
         'password_reset' => 'password.request',
-        'password_email' => 'password.email'
+        'password_email' => 'password.email',
+        'password_update' => 'password.update',
+        'password_confirm' => 'password.confirm',
+        'verification_send' => 'verification.send'
     ],
 ```
 
-> Note: Only route names are allowed here, not URLs.
+> Note: Only route names are allowed here, not URLs. And route name used in auth views are configurable here only. Laravel may have some additional routes depending on your auth scaffolding (e.g., laravel-ui, laravel-breeze, or fortify.
 
 > Note: Routes are being checked using `\Route::has()` method, hence in case of an invalid route name, '#' will be set as action. If your defined routes are not working, this might be the case.
 
