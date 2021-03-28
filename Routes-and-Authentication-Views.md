@@ -16,7 +16,7 @@ In this section you can specify the authentication route names. By default, the 
     ],
 ```
 
-> Note: Only route names are allowed here, not URLs. And route name used in auth views are configurable here only. Laravel may have some additional routes depending on your auth scaffolding (e.g., laravel-ui, laravel-breeze, or fortify.
+> Note: Only route names are allowed here, not URLs. And route name used in auth views are configurable here only. Laravel may have some additional routes depending on your auth scaffolding (e.g., laravel-ui, laravel-breeze, or fortify).
 
 > Note: Routes are being checked using `\Route::has()` method, hence in case of an invalid route name, '#' will be set as action. If your defined routes are not working, this might be the case.
 
@@ -24,7 +24,7 @@ In this section you can specify the authentication route names. By default, the 
 
 ## Authentication View
 
-In this group, you can customize the look of default authentication views. Note that, for simplicity, only **login**, **register**, and **forgot password** views are provided. You can follow the structure of these pages to create other authentication views like **email confirmation** and **password reset**. There are three keys to customize the base layout:
+In this group, you can customize the look of default authentication views. There are three keys to customize the base layout:
 
 1. `heading_classes`: Heading is the section where your brand name and logo will be displayed. (optional)
 2. `heading_image_classes`: Classes to apply on the brand logo in heading section. (optional)
